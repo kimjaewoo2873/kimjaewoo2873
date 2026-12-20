@@ -60,7 +60,7 @@
 
 | Project | About |
 | :--- | :--- |
-| [헬로시니](https://github.com/HSU-Keroro/safehome-ai) | 온디바이스 AI 생활 안전 에이전트 |
+| [헬로시니](https://github.com/HSU-Keroro/safehome-ai) | 온디바이스 AI 생활 안전 에이전트 · 기업 연계 캡스톤 |
 | [뉴뉴](https://github.com/NewNew-Capstone/NEWS-AI-PIPELINE) | 유튜브 뉴스 분석 서비스 |
 | [PAOPAO](https://youtu.be/0waNqEOpFiA) | AI 옷장 & 가상 피팅 서비스 · 시연 영상 |
 | [eTicket](https://github.com/eticket-hsu/eticket) | 예매처 통합 매크로·암표 대응 시스템 |
