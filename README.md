@@ -103,14 +103,8 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>📜 정보처리기사</h3>
-<p><sub>한국산업인력공단 · 국가기술자격</sub></p>
-<p><code>2026.12</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🗄️ SQLD</h3>
-<p><sub>한국데이터산업진흥원 · SQL 개발자</sub></p>
-<p><code>2025.09</code></p>
+<p><b>정보처리기사</b> <code>2026.12</code><br><sub>한국산업인력공단 · 국가기술자격</sub></p>
+<p><b>SQLD</b> <code>2025.09</code><br><sub>한국데이터산업진흥원 · SQL 개발자</sub></p>
 </td>
 </tr>
 </table>
