@@ -32,21 +32,27 @@
 
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-FA7343?style=for-the-badge&logo=swift&logoColor=white)
 
 
-**AI / NLP**
+**AI / On-device**
 
 
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LoRA · PEFT](https://img.shields.io/badge/LoRA_·_PEFT-7B61FF?style=for-the-badge&logo=huggingface&logoColor=white)
+![RKLLM](https://img.shields.io/badge/RKLLM_(NPU)-1F6FEB?style=for-the-badge)
+![sherpa-onnx](https://img.shields.io/badge/sherpa--onnx-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Orange Pi](https://img.shields.io/badge/Orange_Pi_5_Plus-FF6F00?style=for-the-badge)
 
 
 **Database & Infra**
 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
