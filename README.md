@@ -58,12 +58,40 @@
 
 ## 🚀 Projects
 
-| Project | About |
-| :--- | :--- |
-| [헬로시니](https://github.com/HSU-Keroro/safehome-ai) | 온디바이스 AI 생활 안전 에이전트 · 기업 연계 캡스톤 |
-| [뉴뉴](https://github.com/NewNew-Capstone/NEWS-AI-PIPELINE) | 유튜브 뉴스 분석 서비스 |
-| [PAOPAO](https://youtu.be/0waNqEOpFiA) | AI 옷장 & 가상 피팅 서비스 · 시연 영상 |
-| [eTicket](https://github.com/eticket-hsu/eticket) | 예매처 통합 매크로·암표 대응 시스템 |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🏡 헬로시니</h3>
+<p><sub>기업 연계 캡스톤 · 온디바이스 AI</sub></p>
+<p>고령 1인 가구의 외출·취침 전 안전 점검을 돕는 스마트홈 시제품입니다. 음성 요청을 이해하고, 사용자 확인을 거쳐 기기를 제어합니다.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>Qwen · LoRA</code></p>
+<p><a href="https://github.com/HSU-Keroro"><b>GitHub Organization ↗</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📰 뉴뉴 · NewNew</h3>
+<p><sub>유튜브 뉴스 분석 서비스</sub></p>
+<p>뉴스 자막의 사실·의견과 감정 표현을 분석하고, 분석 점수와 근거를 보여주는 서비스입니다.</p>
+<p><code>PyTorch</code> <code>FastAPI</code> <code>Spring Boot</code></p>
+<p><a href="https://github.com/NewNew-Capstone"><b>GitHub Organization ↗</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>👕 PAOPAO</h3>
+<p><sub>AI 옷장 & 가상 피팅 서비스</sub></p>
+<p>내 옷을 등록하고 AI로 코디를 미리 입혀보는 웹·앱 서비스입니다. 옷장 관리부터 가상 피팅, 착장 기록까지 연결합니다.</p>
+<p><code>React Native</code> <code>Spring Boot</code> <code>Gemini</code></p>
+<p><a href="https://github.com/PaoPao-org"><b>GitHub Organization ↗</b></a> · <a href="https://youtu.be/0waNqEOpFiA"><b>Demo ↗</b></a><br><sub>소스 저장소는 비공개입니다.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>🎟️ eTicket</h3>
+<p><sub>매크로·암표 대응 플랫폼</sub></p>
+<p>여러 예매처의 구매 기록을 연결해 의심 거래를 분석하는 MVP입니다. 공통 구매 한도, 동적 QR, 티켓 검증 흐름을 구현했습니다.</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>React</code></p>
+<p><a href="https://github.com/eticket-hsu"><b>GitHub Organization ↗</b></a></p>
+</td>
+</tr>
+</table>
 
 ---
 
