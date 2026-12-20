@@ -105,6 +105,7 @@
 <td width="50%" valign="top">
 <p><b>정보처리기사</b> <code>2026.12</code><br><sub>한국산업인력공단 · 국가기술자격</sub></p>
 <p><b>SQLD</b> <code>2025.09</code><br><sub>한국데이터산업진흥원 · SQL 개발자</sub></p>
+<p><b>TOEIC</b> <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br><sub>공인영어</sub></p>
 </td>
 </tr>
 </table>
