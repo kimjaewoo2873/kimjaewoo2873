@@ -4,6 +4,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=2500&pause=1200&color=FF4D8D&center=true&vCenter=true&width=600&lines=Hi%21+there+I'm+Jaewoo+Kim)](https://git.io/typing-svg)
 
 
+<a href="https://www.gitanimals.org/"><img src="https://render.gitanimals.org/farms/kimjaewoo2873" width="600" alt="gitanimals" /></a>
+
+
 </div>
 
 
