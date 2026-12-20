@@ -116,4 +116,4 @@
 </div>
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC2D6,100:FF4D8D&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70A5FD,100:BF91F3&height=120&section=footer" width="100%" alt="" />
