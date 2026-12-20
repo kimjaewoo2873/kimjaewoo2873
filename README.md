@@ -65,7 +65,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🏡 헬로시니</h3>
-<p><sub>기업 연계 프로젝트 · 온디바이스 AI</sub></p>
+<p><sub>기업 연계 프로젝트 · 온디바이스 AI</sub><br><b>🏆 우수상</b></p>
 <p>고령 1인 가구의 외출·취침 전 안전 점검을 돕는 스마트홈 시제품입니다. 음성 요청을 이해하고, 사용자 확인을 거쳐 기기를 제어합니다.</p>
 <p><code>Python</code> <code>FastAPI</code> <code>Qwen · LoRA</code></p>
 <p><a href="https://github.com/HSU-Keroro"><b>GitHub Organization ↗</b></a></p>
@@ -95,6 +95,17 @@
 </td>
 </tr>
 </table>
+
+---
+
+## 📜 Certifications
+
+<div align="center">
+
+![정보처리기사](https://img.shields.io/badge/정보처리기사-2026.12-FF4D8D?style=for-the-badge)
+![SQLD](https://img.shields.io/badge/SQLD-2025.09-FF4D8D?style=for-the-badge)
+
+</div>
 
 ---
 
