@@ -100,12 +100,20 @@
 
 ## 📜 Certifications
 
-<div align="center">
-
-![정보처리기사](https://img.shields.io/badge/정보처리기사-2026.12-FF4D8D?style=for-the-badge)
-![SQLD](https://img.shields.io/badge/SQLD-2025.09-FF4D8D?style=for-the-badge)
-
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📜 정보처리기사</h3>
+<p><sub>한국산업인력공단 · 국가기술자격</sub></p>
+<p><code>2026.12</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🗄️ SQLD</h3>
+<p><sub>한국데이터산업진흥원 · SQL 개발자</sub></p>
+<p><code>2025.09</code></p>
+</td>
+</tr>
+</table>
 
 ---
 
