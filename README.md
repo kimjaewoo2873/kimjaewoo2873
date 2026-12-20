@@ -62,7 +62,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🏡 헬로시니</h3>
-<p><sub>기업 연계 캡스톤 · 온디바이스 AI</sub></p>
+<p><sub>기업 연계 프로젝트 · 온디바이스 AI</sub></p>
 <p>고령 1인 가구의 외출·취침 전 안전 점검을 돕는 스마트홈 시제품입니다. 음성 요청을 이해하고, 사용자 확인을 거쳐 기기를 제어합니다.</p>
 <p><code>Python</code> <code>FastAPI</code> <code>Qwen · LoRA</code></p>
 <p><a href="https://github.com/HSU-Keroro"><b>GitHub Organization ↗</b></a></p>
