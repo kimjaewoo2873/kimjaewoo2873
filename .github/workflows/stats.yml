@@ -36,7 +36,10 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true
           path: dist/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # STATS_TOKEN: read-only token that also covers private repositories.
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          # Pinned so new releases never receive the token automatically.
+          core_version: "2.3.1"
           fail_on_error: "true"
 
       - name: Publish cards to stats-output branch
