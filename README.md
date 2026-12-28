@@ -124,10 +124,10 @@
 <div align="center">
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kimjaewoo2873&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://raw.githubusercontent.com/kimjaewoo2873/kimjaewoo2873/stats-output/stats.svg)
 
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kimjaewoo2873&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
+![Top Languages](https://raw.githubusercontent.com/kimjaewoo2873/kimjaewoo2873/stats-output/top-langs.svg)
 
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=kimjaewoo2873&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
